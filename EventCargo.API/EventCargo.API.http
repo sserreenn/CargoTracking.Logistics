@@ -1,0 +1,6 @@
+@EventCargo.API_HostAddress = http://localhost:5197
+
+GET {{EventCargo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
